@@ -13,6 +13,8 @@
 
 # TinyAgent
 
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/redbasecap)
+
 **TinyAgent** is a lightweight AI agent framework designed to run on ESP32 and Arduino-compatible microcontrollers. It brings the power of LLM-driven autonomous agents to the embedded world — with minimal memory footprint and maximum flexibility.
 
 ## Why TinyAgent?
